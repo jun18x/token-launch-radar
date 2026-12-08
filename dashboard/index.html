@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Launch Radar — pre-token protocols ranked by expected launch value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#board">Skip to the board</a>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true"></div>
+    <div>
+      <h1>Token Launch Radar</h1>
+      <p class="tagline">Pre-token protocols ranked by expected launch value — and what to do about each one.</p>
+    </div>
+  </div>
+  <div class="snapshot-note" id="snapshot-note"></div>
+</header>
+<div class="integrity" id="integrity" role="note"></div>
+<nav class="tabs" id="tabs" aria-label="Views">
+  <button type="button" data-view="board" class="tab is-active">Radar board</button>
+  <button type="button" data-view="live" class="tab">Already trading</button>
+  <button type="button" data-view="method" class="tab">How the radar works</button>
+</nav>
+<main id="board" tabindex="-1" aria-busy="true"></main>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
